@@ -1,149 +1,243 @@
-# What's New in FITNESS
-
-Built forward. Tracked clearly. Newest first.
-
----
+# Changelog
 
 ## 1.20 — 2026-08-26
 
-- The app is now called **FITNESS** — on the launcher, inside every screen, on the shared PDF report and across the repository.
-- Nothing else changed: your workouts, macro history, weight log, goals, favourites and settings carry straight over, and backups written under the old name still restore.
+### Changed
+- App renamed from FindASet to FITNESS; data and backups carry over.
 
 ## 1.19 — 2026-08-24
 
-- The interface is monochrome by default: neutral chrome end to end, with colour kept for the things that actually mean something — a macro past its target, a warning, the training phase you are in.
-- The last of the old green tint is gone from backgrounds, panels, gauges and the launcher icon, so a chosen accent colour now reads true instead of sitting on a tinted ground.
-- A neutral MONO accent joins the picker as the new default; all sixteen colours are still there and one tap away.
-- The workout notification takes your chosen accent colour instead of a fixed one.
+### Added
+- Neutral MONO accent in the colour picker, now the default; all sixteen colours remain available.
+
+### Changed
+- Interface is monochrome by default; colour marks only macros past target, warnings and the current training phase.
+- Backgrounds, panels, gauges and the launcher icon drop the green tint, so the chosen accent colour displays accurately.
+- Workout notification uses the chosen accent colour instead of a fixed one.
 
 ## 1.18 — 2026-08-17
 
-- Macros can start over: clear just the day you are viewing, or wipe the entire logged history — each behind its own confirmation step.
-- Goals and favourites are never touched by either reset.
+### Added
+- Macro reset for the viewed day or the entire logged history, each with its own confirmation step.
+
+### Changed
+- Macro resets leave goals and favourites untouched.
 
 ## 1.17 — 2026-08-14
 
-- The voice stopped talking over itself: counted numbers are spoken as words, played slower and through a clearer tone, and the rep count now waits until the announcement has actually finished.
-- Announcements got shorter — the rep target is already on screen and no longer read out at the top and tail of every set.
-- The voice releases its memory after ten unused minutes outside a workout, freeing the device for everything else.
-- Completing a set now means "carry on": a paused set completes correctly, timed sets can be completed instead of only skipped, and timed call-outs read out the time that is left.
-- The live notification counts every second instead of jumping in steps of five.
-- New in-workout overview: everything done with its result, what is running and what is still coming — with corrections you can make on the spot, typed in or nudged with steppers.
-- The rest screen carries the next exercise's target and what you managed on it last time; a tempo bar above the ring opens and closes at the exercise's own rhythm.
-- A finished workout can write itself up as a shareable report; the newest twenty are kept and managed from a new settings card.
-- Training plan: every strength day opens with easy skipping, the running week is structured into base, long, recovery and interval sessions, and rows no longer need a table.
-- Runs stopped being logged as lifts — a pace note like "6 km/h" is no longer read as six kilograms, and a number only counts as weight when it says kg.
+### Added
+- In-workout overview lists completed sets with results, the current set and upcoming sets.
+- In-workout overview allows corrections by typing or with steppers.
+- Rest screen shows the next exercise's target and the previous result for it.
+- Tempo bar above the rest ring opens and closes at the exercise's rhythm.
+- Finished workouts generate a shareable report; the newest 20 are kept and managed from a new settings card.
+- Timed sets can be completed instead of only skipped.
+
+### Changed
+- Voice speaks counted numbers as words, slower and in a clearer tone.
+- Rep count starts after the voice announcement ends.
+- Announcements no longer read out the rep target at the start and end of every set.
+- Voice frees its memory after 10 unused minutes outside a workout.
+- Timed call-outs announce the remaining time.
+- Live notification counts every second instead of in steps of five.
+- Training plan starts every strength day with easy skipping.
+- Running week is structured into base, long, recovery and interval sessions.
+- Row exercises in the training plan no longer require a table.
+
+### Fixed
+- Voice no longer talks over itself.
+- Paused sets complete correctly.
+- Runs are no longer logged as lifts; a number counts as weight only with a kg unit.
 
 ## 1.16 — 2026-08-11
 
-- Food history lists each product exactly once — the way you logged it last — instead of one row per portion size.
-- Removing a product clears it at every portion, rather than leaving its other portions behind.
-- The filler pool's history list follows the same rule.
+### Changed
+- Food history lists each product once, with the last logged portion, instead of one row per portion size.
+- Filler pool history follows the same one-row-per-product rule.
+
+### Fixed
+- Removing a product clears it at every portion size.
 
 ## 1.15 — 2026-08-11
 
-- Food history now leads with what you actually ate last, ordered by real time of use rather than by the day an entry was filed under.
-- Saved foods take their place in the same time-ordered list instead of sitting pinned above everything else.
+### Changed
+- Food history is ordered by actual time of use instead of the entry date.
+- Saved foods appear in the time-ordered list instead of pinned at the top.
 
 ## 1.14 — 2026-08-10
 
-- The easy training days became a real outdoor run instead of a machine session, and Sunday joined them — leaving one true rest day in the week.
+### Changed
+- Easy training days become outdoor runs instead of machine sessions; Sunday joins them, leaving one rest day per week.
 
 ## 1.13 — 2026-07-27
 
-- Stand today's session down with one tap: macro targets, reminder and readouts switch to rest for that day without touching the plan. Tap again to put it back.
-- The spoken screen-entry line is limited to once a day and no longer clears its throat first.
-- Audit round: the voice ducks your music while it speaks, timers survive a dark screen, and deletions ask before they act.
-- Long histories load and save faster, and logging a set no longer rewrites years of history.
+### Added
+- One-tap rest day switches macro targets, reminder and readouts to rest for today without changing the plan; a second tap reverts it.
+- Voice lowers music volume while speaking.
+- Deletions ask for confirmation.
+
+### Changed
+- Spoken screen-entry line plays at most once a day and without a leading cue.
+- Long histories load and save faster; logging a set no longer rewrites the full history.
+
+### Fixed
+- Timers keep running while the screen is off.
 
 ## 1.12 — 2026-07-25
 
-- Building a workout became five simple steps, from name to review, with a running duration estimate.
-- The label scanner goes multilingual and tells calories from kilojoules reliably.
-- Optional, off-by-default barcode lookup: fetch exact nutrition values online when a label is unreadable.
-- The Analysis voice reads your actual log instead of speaking in generalities, and the operator name is spoken as a word rather than letter by letter.
-- Settings moved into a terminal-style self-test line on the boot screen.
+### Added
+- Optional barcode lookup, off by default, fetches exact nutrition values online when a label is unreadable.
+- Label scanner supports multiple languages.
+
+### Changed
+- Workout builder uses five steps from name to review, with a running duration estimate.
+- Analysis voice refers to the actual log instead of general statements.
+- Settings open from a terminal-style self-test line on the boot screen.
+
+### Fixed
+- Label scanner distinguishes calories from kilojoules reliably.
+- Operator name is spoken as a word instead of letter by letter.
 
 ## 1.11 — 2026-07-22
 
-- Boot report type is 5% smaller, so the startup sequence sits more comfortably on screen.
+### Changed
+- Boot report text is 5% smaller to fit the screen better.
 
 ## 1.10 — 2026-07-20
 
-- Every tap stays fast: saving moved off the interface thread and the log is indexed by day.
-- A workout survives the app being killed — it resumes where it stood instead of restarting.
-- The boot report replays on every app open and fits the screen without scrolling.
-- Faster startup, a lower memory ceiling while scanning, a notification bar that takes your accent colour, and honest touch targets throughout.
+### Added
+- Interrupted workouts resume where they stopped after the app is closed by the system.
+
+### Changed
+- Saving no longer slows down the interface, and the log is organised by day for faster access.
+- Boot report replays on every app open and fits the screen without scrolling.
+- Startup is faster and memory use while scanning is lower.
+- Notification bar uses the accent colour.
+
+### Fixed
+- Touch targets match their visible size throughout the app.
 
 ## 1.9 — 2026-07-20
 
-- Landscape unlocked: every screen lays itself out for the orientation it is in.
-- Colour-vision support — deuteranopia, protanopia, tritanopia and monochrome modes, with text markers so meaning never rests on colour alone and a safe accent offered when the current one collides.
-- Animations no longer depend on the system animation switch being on.
+### Added
+- Landscape layout on every screen.
+- Colour-vision modes for deuteranopia, protanopia, tritanopia and monochrome, with text markers alongside colour.
+- Safe accent suggestion when the current accent conflicts with a colour-vision mode.
+
+### Fixed
+- Animations play even when system animations are turned off.
 
 ## 1.8 — 2026-07-20
 
-- New boot terminal launch screen: the app opens on a status report rather than a menu.
-- The accent colour is spent where it carries meaning instead of being sprayed across the interface.
+### Added
+- Boot terminal launch screen opens the app on a status report instead of a menu.
+
+### Changed
+- Accent colour is limited to elements that carry meaning.
 
 ## 1.7 — 2026-07-19
 
-- App-wide SPRING TERMINAL restyle, with the launcher icon recoloured to match.
-- Smaller install: unused image assets removed.
+### Changed
+- App-wide SPRING TERMINAL restyle, with a recoloured launcher icon to match.
+
+### Removed
+- Unused image assets, reducing install size.
 
 ## 1.6 — 2026-07-18
 
-- Back no longer closes the app by accident — it asks first.
-- App-wide restyle with a mono-accent interface, a custom notification and a matching widget.
-- Automatic backups on an interval and to a folder you choose.
-- The alert colour now contrasts your selected accent and is reserved for actual alerts.
-- The About card carries the author name and the support links.
+### Added
+- Automatic backups on an interval to a chosen folder.
+- Custom notification and a matching widget.
+- About card shows the author name and support links.
+
+### Changed
+- App-wide restyle with a mono-accent interface.
+- Alert colour contrasts the selected accent and is used only for alerts.
+
+### Fixed
+- Back asks for confirmation before closing the app.
 
 ## 1.5 — 2026-07-13
 
-- Cyberpunk red became the default, with 15 selectable interface accents.
-- New dumbbell launcher icon and an app-wide elegance pass on controls and typography.
+### Added
+- 15 selectable interface accents.
+- Dumbbell launcher icon.
+
+### Changed
+- Cyberpunk red is the default accent.
+- Controls and typography are refined app-wide.
 
 ## 1.4 — 2026-07-13
 
-- Modern-cyberpunk redesign: rounder controls, lighter type, and a quick-log dropdown for macros.
-- New home-screen widget — today's calories and protein / carbs / fat at a glance; tap to open.
-- The voice no longer overlaps itself and fades out when you leave a speaking screen.
+### Added
+- Home-screen widget shows today's calories, protein, carbs and fat; tapping it opens the app.
+- Quick-log dropdown for macros.
+
+### Changed
+- Redesign with rounder controls and lighter type.
+- Voice fades out when leaving a screen that speaks.
+
+### Fixed
+- Voice no longer overlaps itself.
 
 ## 1.3 — 2026-07-05
 
-- First-run disclaimer so the tool's scope and limits are clear before you use it.
-- A public-domain male announcer voice joins the female one.
-- Full third-party notices and author credits in the About card.
-- FILL MACROS pinned below the scrolling log, and a clear notice when camera permission is denied.
-- Food database: cooked and skinless poultry variants, corrected wing calories, and a curated filler preference list.
+### Added
+- First-run disclaimer explains the app's scope and limits.
+- Public-domain male announcer voice alongside the female voice.
+- Third-party notices and author credits in the About card.
+- Notice when camera permission is denied.
+- Cooked and skinless poultry variants and a curated filler preference list in the food database.
+
+### Changed
+- FILL MACROS is pinned below the scrolling log.
+
+### Fixed
+- Calorie values for poultry wings.
 
 ## 1.2 — 2026-07-04
 
+### Added
 - One-tap session start from the home screen; NEW opens the guided builder first.
-- Quick-log strip under the fuel tanks, day-type goals via a banner, and FILL MACROS below the log.
+- Quick-log strip under the fuel tanks.
+- Day-type goals selectable via a banner.
 - Body-weight log gains 0.1 kg steppers, per-day editing, a delete confirmation and a clearable goal.
-- Haptic feedback on all controls, plus a redesigned switch, slider, date picker and label-scan screen.
+- Haptic feedback on all controls.
 - Workout editor gains duplicate and name suggestions.
+
+### Changed
+- FILL MACROS is placed below the log.
+- Switch, slider, date picker and label-scan screen are redesigned.
 
 ## 1.1 — 2026-07-04
 
-- Fill Macros rewritten to solve all food amounts jointly and never overshoot your remaining targets.
-- Food database roughly doubled, with corrected macros, peel-explicit names, and smarter multilingual matching for compounds, prefixes and typos.
-- Label scanner reliability pass: right column on multi-column labels, repaired dropped decimals, kJ-only labels, and no impossible values.
-- Crash-safe saving and a hardened backup import.
-- Honest personal records, per-day-type adherence, and no double-logging.
-- Dropdowns start collapsed so long lists stay manageable.
+### Added
+- Food database roughly doubles in size, with names that state whether peel is included.
+- Food search matches compounds, prefixes and typos across languages.
+- Adherence tracking per day type.
+
+### Changed
+- FILL MACROS calculates all food amounts together and never exceeds the remaining targets.
+- Dropdowns start collapsed.
+- Saving is crash-safe and backup import is more robust.
+
+### Fixed
+- Macro values in the food database.
+- Label scanner reads the correct column on multi-column labels, restores dropped decimals and handles kJ-only labels.
+- Label scanner rejects impossible values.
+- Personal records are calculated correctly.
+- Entries are no longer logged twice.
 
 ## 1.0 — 2026-06-30
 
+### Added
 - First public release.
-- Guided workout player: timeline, circular timer, voice cues, spoken rest countdowns and session summary.
+- Guided workout player with timeline, circular timer, voice cues, spoken rest countdowns and session summary.
 - Rep and set logging with weight per set, estimated 1RM tracking and announced personal records.
 - Training plans, calendar and logbook with heatmap, streaks and per-day notes.
-- Macro tracking with a food library, favourites, fuel-tank goals, a live daily notification and the FILL MACROS calculator.
+- Macro tracking with food library, favourites, fuel-tank goals, a live daily notification and the FILL MACROS calculator.
 - Multilingual food database, searchable in 15 languages.
 - On-device nutrition-label scanner with an energy cross-check.
 - Body-weight log with goal and trend.
-- Neural offline announcer with selectable voices, styles and effects.
-- Local backup export and import. No account, no cloud, no ads, no tracking.
+- Offline announcer with selectable voices, styles and effects.
+- Local backup export and import; no account, cloud, ads or tracking.

@@ -2,3 +2,14 @@
 *.apk
 *.aab
 .DS_Store
+
+# Never in the repository
+.claude/
+CLAUDE.md
+AGENTS.md
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.env
+*demo*.html
